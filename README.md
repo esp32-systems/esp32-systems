@@ -38,7 +38,6 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [BBC Micro Model B and B+, and Master 128](https://github.com/esp32-systems/acorn-bbc-micro) | [Latest release](https://github.com/esp32-systems/acorn-bbc-micro/releases/latest) |
 | [BBC A3000 (Acorn Archimedes)](https://github.com/esp32-systems/archimedes-a3000) | [Latest release](https://github.com/esp32-systems/archimedes-a3000/releases/latest) |
 | [Sinclair QL](https://github.com/esp32-systems/sinclair-ql) | [Latest release](https://github.com/esp32-systems/sinclair-ql/releases/latest) |
-| [ZX Spectrum Next](https://github.com/esp32-systems/spectrum-next) | [Latest release](https://github.com/esp32-systems/spectrum-next/releases/latest) |
 
 ### Atari, Commodore and Tandy
 
@@ -91,6 +90,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Aquarius+](https://github.com/esp32-systems/aquarius-plus) | [Latest release](https://github.com/esp32-systems/aquarius-plus/releases/latest) |
 | [Commander X16](https://github.com/esp32-systems/commander-x16) | [Latest release](https://github.com/esp32-systems/commander-x16/releases/latest) |
 | [Neo6502](https://github.com/esp32-systems/neo6502) | [Latest release](https://github.com/esp32-systems/neo6502/releases/latest) |
+| [ZX Spectrum Next](https://github.com/esp32-systems/spectrum-next) | [Latest release](https://github.com/esp32-systems/spectrum-next/releases/latest) |
 
 ## Using one
 
