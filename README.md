@@ -1,0 +1,80 @@
+# Emulators for the Olimex ESP32-P4-PC
+
+36 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+
+[<img src="board.jpg" width="420" alt="The Olimex ESP32-P4-PC board">](https://www.olimex.com/Products/IoT/ESP32-P4/ESP32-P4-PC/open-source-hardware)
+
+**[Buy the board from Olimex](https://www.olimex.com/Products/IoT/ESP32-P4/ESP32-P4-PC/open-source-hardware)**
+
+## The systems
+
+### Acorn and Sinclair
+
+| System | Download |
+| --- | --- |
+| [BBC Micro Model B and B+, and Master 128](https://github.com/esp32-systems/acorn-bbc-micro) | [Latest release](https://github.com/esp32-systems/acorn-bbc-micro/releases/latest) |
+| [BBC A3000 (Acorn Archimedes)](https://github.com/esp32-systems/archimedes-a3000) | [Latest release](https://github.com/esp32-systems/archimedes-a3000/releases/latest) |
+| [Sinclair QL](https://github.com/esp32-systems/sinclair-ql) | [Latest release](https://github.com/esp32-systems/sinclair-ql/releases/latest) |
+| [ZX Spectrum Next](https://github.com/esp32-systems/spectrum-next) | [Latest release](https://github.com/esp32-systems/spectrum-next/releases/latest) |
+
+### Atari, Commodore and Tandy
+
+| System | Download |
+| --- | --- |
+| [Amiga A1200, A500 and CD32](https://github.com/esp32-systems/amiga-1200) | [Latest release](https://github.com/esp32-systems/amiga-1200/releases/latest) |
+| [Atari 400, 800, 800XL, 130XE and XEGS](https://github.com/esp32-systems/atari-8-bit) | [Latest release](https://github.com/esp32-systems/atari-8-bit/releases/latest) |
+| [Atari ST, STE and Mega STE](https://github.com/esp32-systems/atari-mega-ste) | [Latest release](https://github.com/esp32-systems/atari-mega-ste/releases/latest) |
+| [Commodore 128](https://github.com/esp32-systems/commodore-128) | [Latest release](https://github.com/esp32-systems/commodore-128/releases/latest) |
+| [Commodore 65](https://github.com/esp32-systems/commodore-65) | [Latest release](https://github.com/esp32-systems/commodore-65/releases/latest) |
+| [Commodore Plus/4](https://github.com/esp32-systems/commodore-plus4) | [Latest release](https://github.com/esp32-systems/commodore-plus4/releases/latest) |
+| [Commodore VIC-20](https://github.com/esp32-systems/commodore-vic20) | [Latest release](https://github.com/esp32-systems/commodore-vic20/releases/latest) |
+| [Tandy Color Computer 2 and 3, and Dragon 32 and 64](https://github.com/esp32-systems/tandy-coco-dragon) | [Latest release](https://github.com/esp32-systems/tandy-coco-dragon/releases/latest) |
+
+### Other home computers
+
+| System | Download |
+| --- | --- |
+| [Amstrad CPC 464, 664 and 6128, Plus and GX4000](https://github.com/esp32-systems/amstrad-cpc) | [Latest release](https://github.com/esp32-systems/amstrad-cpc/releases/latest) |
+| [Apple II, II Plus, IIe and IIc](https://github.com/esp32-systems/apple-ii) | [Latest release](https://github.com/esp32-systems/apple-ii/releases/latest) |
+| [Camputers Lynx](https://github.com/esp32-systems/camputers-lynx) | [Latest release](https://github.com/esp32-systems/camputers-lynx/releases/latest) |
+| [COMX-35](https://github.com/esp32-systems/comx-35) | [Latest release](https://github.com/esp32-systems/comx-35/releases/latest) |
+| [Cybervision 2001](https://github.com/esp32-systems/cybervision) | [Latest release](https://github.com/esp32-systems/cybervision/releases/latest) |
+| [DAI Personal Computer](https://github.com/esp32-systems/dai) | [Latest release](https://github.com/esp32-systems/dai/releases/latest) |
+| [Dragon Beta (Dragon 128)](https://github.com/esp32-systems/dragon-beta) | [Latest release](https://github.com/esp32-systems/dragon-beta/releases/latest) |
+| [Elan Enterprise](https://github.com/esp32-systems/elan-enterprise) | [Latest release](https://github.com/esp32-systems/elan-enterprise/releases/latest) |
+| [Flare One](https://github.com/esp32-systems/flare-one) | [Latest release](https://github.com/esp32-systems/flare-one/releases/latest) |
+| [Mindset](https://github.com/esp32-systems/mindset) | [Latest release](https://github.com/esp32-systems/mindset/releases/latest) |
+| [MSX](https://github.com/esp32-systems/msx-turbor) | [Latest release](https://github.com/esp32-systems/msx-turbor/releases/latest) |
+| [NABU PC](https://github.com/esp32-systems/nabu) | [Latest release](https://github.com/esp32-systems/nabu/releases/latest) |
+| [Oric-1, Oric Atmos and Telestrat](https://github.com/esp32-systems/oric) | [Latest release](https://github.com/esp32-systems/oric/releases/latest) |
+| [SAM Coupé](https://github.com/esp32-systems/sam-coupe) | [Latest release](https://github.com/esp32-systems/sam-coupe/releases/latest) |
+| [Sharp MZ-700, MZ-80K and MZ-80A](https://github.com/esp32-systems/sharp-mz700) | [Latest release](https://github.com/esp32-systems/sharp-mz700/releases/latest) |
+| [Sharp X1 and X1 turbo](https://github.com/esp32-systems/sharp-x1) | [Latest release](https://github.com/esp32-systems/sharp-x1/releases/latest) |
+| [TI-99/8](https://github.com/esp32-systems/ti99-8) | [Latest release](https://github.com/esp32-systems/ti99-8/releases/latest) |
+
+### Consoles
+
+| System | Download |
+| --- | --- |
+| [Casio PV-1000](https://github.com/esp32-systems/casio-pv1000) | [Latest release](https://github.com/esp32-systems/casio-pv1000/releases/latest) |
+| [VTech CreatiVision](https://github.com/esp32-systems/creativision) | [Latest release](https://github.com/esp32-systems/creativision/releases/latest) |
+| [Epoch Cassette Vision](https://github.com/esp32-systems/epoch-cassettevision) | [Latest release](https://github.com/esp32-systems/epoch-cassettevision/releases/latest) |
+| [Mattel Intellivision](https://github.com/esp32-systems/mattel-intellivision) | [Latest release](https://github.com/esp32-systems/mattel-intellivision/releases/latest) |
+
+### Modern machines
+
+| System | Download |
+| --- | --- |
+| [Aquarius+](https://github.com/esp32-systems/aquarius-plus) | [Latest release](https://github.com/esp32-systems/aquarius-plus/releases/latest) |
+| [Commander X16](https://github.com/esp32-systems/commander-x16) | [Latest release](https://github.com/esp32-systems/commander-x16/releases/latest) |
+| [Neo6502](https://github.com/esp32-systems/neo6502) | [Latest release](https://github.com/esp32-systems/neo6502/releases/latest) |
+
+## Using one
+
+Each release has a file for the board, a Linux program and a Windows program. Its `install.md` says how to put it on the board, and its `usage.md` how to use it.
+
+Most of them need ROMs from the original machine, which aren't included as they are copyright. `roms.md` in each release lists what it needs.
+
+---
+
+The board's picture is by [Olimex](https://github.com/OLIMEX/ESP32-P4-PC), under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
