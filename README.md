@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-39 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+40 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -74,6 +74,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Sharp MZ-700, MZ-80K and MZ-80A](https://github.com/esp32-systems/sharp-mz700) | [Latest release](https://github.com/esp32-systems/sharp-mz700/releases/latest) |
 | [Sharp X1 and X1 turbo](https://github.com/esp32-systems/sharp-x1) | [Latest release](https://github.com/esp32-systems/sharp-x1/releases/latest) |
 | [TI-99/2](https://github.com/esp32-systems/ti99-2) | [Latest release](https://github.com/esp32-systems/ti99-2/releases/latest) |
+| [TI-99/4A](https://github.com/esp32-systems/ti99-4a) | [Latest release](https://github.com/esp32-systems/ti99-4a/releases/latest) |
 | [TI-99/8](https://github.com/esp32-systems/ti99-8) | [Latest release](https://github.com/esp32-systems/ti99-8/releases/latest) |
 
 ### Consoles
