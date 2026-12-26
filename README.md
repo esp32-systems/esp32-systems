@@ -8,7 +8,15 @@
 
 ### [Buy the ESP32-P4-PC from Olimex : 24.95 EUR](https://www.olimex.com/Products/IoT/ESP32-P4/ESP32-P4-PC/open-source-hardware)
 
-It is made by [Olimex](https://www.olimex.com/), in Bulgaria. You also need an SD card, an HDMI monitor and a USB keyboard.
+It is made by [Olimex](https://www.olimex.com/), in Bulgaria. You also need :
+
+- an SD card
+- an HDMI monitor
+- a USB keyboard
+- speakers
+- a USB-C data cable, to put the emulators on it from a PC (some cables only charge)
+- an Ethernet cable, for getting online
+- a USB gamepad and a USB mouse, if you want them
 
 These sell it too :
 
