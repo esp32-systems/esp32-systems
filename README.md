@@ -65,6 +65,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Dragon Beta (Dragon 128)](https://github.com/esp32-systems/dragon-beta) | [Latest release](https://github.com/esp32-systems/dragon-beta/releases/latest) |
 | [Elan Enterprise](https://github.com/esp32-systems/elan-enterprise) | [Latest release](https://github.com/esp32-systems/elan-enterprise/releases/latest) |
 | [Flare One](https://github.com/esp32-systems/flare-one) | [Latest release](https://github.com/esp32-systems/flare-one/releases/latest) |
+| [Jupiter Ace](https://github.com/esp32-systems/jupiter-ace) | [Latest release](https://github.com/esp32-systems/jupiter-ace/releases/latest) |
 | [Mindset](https://github.com/esp32-systems/mindset) | [Latest release](https://github.com/esp32-systems/mindset/releases/latest) |
 | [MSX 1, 2, 2+ and Turbo R](https://github.com/esp32-systems/msx-turbor) | [Latest release](https://github.com/esp32-systems/msx-turbor/releases/latest) |
 | [NABU PC](https://github.com/esp32-systems/nabu) | [Latest release](https://github.com/esp32-systems/nabu/releases/latest) |
