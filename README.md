@@ -2,9 +2,22 @@
 
 36 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
+## The board
+
 [<img src="board.jpg" width="420" alt="The Olimex ESP32-P4-PC board">](https://www.olimex.com/Products/IoT/ESP32-P4/ESP32-P4-PC/open-source-hardware)
 
-**[Buy the board from Olimex](https://www.olimex.com/Products/IoT/ESP32-P4/ESP32-P4-PC/open-source-hardware)**
+### [Buy the ESP32-P4-PC from Olimex : 24.95 EUR](https://www.olimex.com/Products/IoT/ESP32-P4/ESP32-P4-PC/open-source-hardware)
+
+It is made by [Olimex](https://www.olimex.com/), in Bulgaria. You also need an SD card, an HDMI monitor and a USB keyboard.
+
+These sell it too :
+
+| Supplier | Price |
+| --- | --- |
+| [Mouser](https://www.mouser.com/ProductDetail/Olimex-Ltd/ESP32-P4-PC?qs=Omd18uQ5iJEaqvHntT7MFw%3D%3D) | About 29 USD |
+| [DigiKey](https://www.digikey.com/en/products/detail/olimex-ltd/ESP32-P4-PC/29208985) | About 25 EUR |
+
+Olimex has [more distributors](https://www.olimex.com/Distributors/) around the world, which may have it or be able to get it. The prices are those of December 2026. Tax and postage may be extra.
 
 ## The systems
 
