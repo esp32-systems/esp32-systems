@@ -67,7 +67,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Elan Enterprise](https://github.com/esp32-systems/elan-enterprise) | [Latest release](https://github.com/esp32-systems/elan-enterprise/releases/latest) |
 | [Flare One](https://github.com/esp32-systems/flare-one) | [Latest release](https://github.com/esp32-systems/flare-one/releases/latest) |
 | [Mindset](https://github.com/esp32-systems/mindset) | [Latest release](https://github.com/esp32-systems/mindset/releases/latest) |
-| [MSX](https://github.com/esp32-systems/msx-turbor) | [Latest release](https://github.com/esp32-systems/msx-turbor/releases/latest) |
+| [MSX 1, 2, 2+ and Turbo R](https://github.com/esp32-systems/msx-turbor) | [Latest release](https://github.com/esp32-systems/msx-turbor/releases/latest) |
 | [NABU PC](https://github.com/esp32-systems/nabu) | [Latest release](https://github.com/esp32-systems/nabu/releases/latest) |
 | [Oric-1, Oric Atmos and Telestrat](https://github.com/esp32-systems/oric) | [Latest release](https://github.com/esp32-systems/oric/releases/latest) |
 | [SAM Coupé](https://github.com/esp32-systems/sam-coupe) | [Latest release](https://github.com/esp32-systems/sam-coupe/releases/latest) |
