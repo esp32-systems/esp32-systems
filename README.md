@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-44 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+45 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -92,6 +92,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 
 | System | Download |
 | --- | --- |
+| [Agon Light](https://github.com/esp32-systems/agon-light) | [Latest release](https://github.com/esp32-systems/agon-light/releases/latest) |
 | [Aquarius+](https://github.com/esp32-systems/aquarius-plus) | [Latest release](https://github.com/esp32-systems/aquarius-plus/releases/latest) |
 | [Commander X16](https://github.com/esp32-systems/commander-x16) | [Latest release](https://github.com/esp32-systems/commander-x16/releases/latest) |
 | [GameTank](https://github.com/esp32-systems/gametank) | [Latest release](https://github.com/esp32-systems/gametank/releases/latest) |
