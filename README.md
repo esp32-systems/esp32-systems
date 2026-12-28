@@ -119,6 +119,17 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [X65](https://github.com/esp32-systems/x65) | [Latest release](https://github.com/esp32-systems/x65/releases/latest) |
 | [ZX Spectrum Next](https://github.com/esp32-systems/spectrum-next) | [Latest release](https://github.com/esp32-systems/spectrum-next/releases/latest) |
 
+## The launcher
+
+By itself, the board holds one emulator. The launcher keeps seven on it, with a menu to choose between them. **It is coming soon** : the download will be here.
+
+- The one you ran last starts by itself when the board is switched on.
+- To get the menu, hold Shift at power up, or press Shift-Pause while an emulator is running.
+- The menu can put any emulator in one of the seven slots, from the SD card, or straight from GitHub with an Ethernet cable in the board.
+- Refresh, in the same menu, brings all the ones you have up to date.
+
+It has every system here but the Lisp machine, which is too big for a slot. It is only for the board : on a PC, each emulator is a program of its own.
+
 ## Using one
 
 Each release has a file for the board, a Linux program and a Windows program. Its `install.md` says how to put it on the board, and its `usage.md` how to use it.
