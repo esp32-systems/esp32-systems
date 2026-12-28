@@ -6,7 +6,7 @@
 
 ## The launcher
 
-By itself, the board holds one emulator. The launcher keeps seven on it, with a menu to choose between them. It is only for the board, and has every system here but the Lisp machine, which is too big for a slot.
+The launcher lets the board hold up to seven emulators, with a menu to choose between them. **It has none in it to begin with** : its seven slots are empty, and you fill them with the ones you want. It is only for the board. Every system here can go in a slot but the Lisp machine, which is too big.
 
 ### [Download the launcher](https://github.com/esp32-systems/loader/releases/latest)
 
@@ -14,9 +14,9 @@ By itself, the board holds one emulator. The launcher keeps seven on it, with a 
 
 1. Download `loader-board.bin` from the link above, and [esptool](https://github.com/espressif/esptool/releases) for your computer. Put them in the same folder.
 2. Connect the board's USB-C socket to your PC.
-3. In a terminal in that folder, type `esptool write-flash 0 loader-board.bin` (`./esptool` on Linux or a Mac). The board restarts, and shows the launcher's menu.
+3. In a terminal in that folder, type `esptool write-flash 0 loader-board.bin` (`./esptool` on Linux or a Mac). The board restarts, and shows the launcher's menu, with seven empty slots.
 
-**To add an emulator**, choose a slot in the menu, and press Tab. The ones in red are on the SD card, and the ones in magenta are on GitHub, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to a folder called `systems` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
+**To put an emulator in a slot**, choose the slot in the menu, and press Tab. The ones in red are on the SD card, and the ones in magenta are on GitHub, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to a folder called `systems` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
 
 **To use it** :
 
