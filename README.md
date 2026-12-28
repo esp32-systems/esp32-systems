@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-55 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+57 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -52,6 +52,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Commodore Plus/4](https://github.com/esp32-systems/commodore-plus4) | [Latest release](https://github.com/esp32-systems/commodore-plus4/releases/latest) |
 | [Commodore VIC-20](https://github.com/esp32-systems/commodore-vic20) | [Latest release](https://github.com/esp32-systems/commodore-vic20/releases/latest) |
 | [Tandy Color Computer 2 and 3, and Dragon 32 and 64](https://github.com/esp32-systems/tandy-coco-dragon) | [Latest release](https://github.com/esp32-systems/tandy-coco-dragon/releases/latest) |
+| [TRS-80 Model I, III and 4](https://github.com/esp32-systems/trs-80) | [Latest release](https://github.com/esp32-systems/trs-80/releases/latest) |
 
 ### Other home computers
 
@@ -111,6 +112,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Aquarius+](https://github.com/esp32-systems/aquarius-plus) | [Latest release](https://github.com/esp32-systems/aquarius-plus/releases/latest) |
 | [Commander X16](https://github.com/esp32-systems/commander-x16) | [Latest release](https://github.com/esp32-systems/commander-x16/releases/latest) |
 | [GameTank](https://github.com/esp32-systems/gametank) | [Latest release](https://github.com/esp32-systems/gametank/releases/latest) |
+| [Lisp machine, a new one](https://github.com/esp32-systems/lisp-machine) | [Latest release](https://github.com/esp32-systems/lisp-machine/releases/latest) |
 | [Neo6502](https://github.com/esp32-systems/neo6502) | [Latest release](https://github.com/esp32-systems/neo6502/releases/latest) |
 | [Oberon](https://github.com/esp32-systems/oberon) | [Latest release](https://github.com/esp32-systems/oberon/releases/latest) |
 | [X65](https://github.com/esp32-systems/x65) | [Latest release](https://github.com/esp32-systems/x65/releases/latest) |
