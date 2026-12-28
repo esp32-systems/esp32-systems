@@ -4,6 +4,32 @@
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
+## The launcher
+
+By itself, the board holds one emulator. The launcher keeps seven on it, with a menu to choose between them. It is only for the board, and has every system here but the Lisp machine, which is too big for a slot.
+
+### [Download the launcher](https://github.com/esp32-systems/loader/releases/latest)
+
+**To install it** (it replaces the emulator that is on the board now ; the SD card isn't changed) :
+
+1. Download `loader-board.bin` from the link above, and [esptool](https://github.com/espressif/esptool/releases) for your computer. Put them in the same folder.
+2. Connect the board's USB-C socket to your PC.
+3. In a terminal in that folder, type `esptool write-flash 0 loader-board.bin` (`./esptool` on Linux or a Mac). The board restarts, and shows the launcher's menu.
+
+**To add an emulator**, choose a slot in the menu, and press Tab. The ones in red are on the SD card, and the ones in magenta are on GitHub, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to a folder called `systems` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
+
+**To use it** :
+
+| | |
+| --- | --- |
+| Up, Down, or a letter | Choose a system |
+| Return | Run it. From then on, it starts by itself when the board is switched on |
+| Shift held at power up, or Shift-Pause in an emulator | Back to the menu |
+| Tab in the main menu | Change what is in a slot |
+| Tab again | Refresh : bring all the emulators you have up to date |
+
+The rest is in its [install.md](https://github.com/esp32-systems/loader/blob/main/documents/install.md) and [usage.md](https://github.com/esp32-systems/loader/blob/main/documents/usage.md).
+
 ## The board
 
 [<img src="board.jpg" width="420" alt="The Olimex ESP32-P4-PC board">](https://www.olimex.com/Products/IoT/ESP32-P4/ESP32-P4-PC/open-source-hardware)
@@ -118,17 +144,6 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Oberon](https://github.com/esp32-systems/oberon) | [Latest release](https://github.com/esp32-systems/oberon/releases/latest) |
 | [X65](https://github.com/esp32-systems/x65) | [Latest release](https://github.com/esp32-systems/x65/releases/latest) |
 | [ZX Spectrum Next](https://github.com/esp32-systems/spectrum-next) | [Latest release](https://github.com/esp32-systems/spectrum-next/releases/latest) |
-
-## The launcher
-
-By itself, the board holds one emulator. The launcher keeps seven on it, with a menu to choose between them. **It is coming soon** : the download will be here.
-
-- The one you ran last starts by itself when the board is switched on.
-- To get the menu, hold Shift at power up, or press Shift-Pause while an emulator is running.
-- The menu can put any emulator in one of the seven slots, from the SD card, or straight from GitHub with an Ethernet cable in the board.
-- Refresh, in the same menu, brings all the ones you have up to date.
-
-It has every system here but the Lisp machine, which is too big for a slot. It is only for the board : on a PC, each emulator is a program of its own.
 
 ## Using one
 
