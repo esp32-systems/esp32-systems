@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-52 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+53 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -91,6 +91,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | System | Download |
 | --- | --- |
 | [Casio PV-1000](https://github.com/esp32-systems/casio-pv1000) | [Latest release](https://github.com/esp32-systems/casio-pv1000/releases/latest) |
+| [ColecoVision](https://github.com/esp32-systems/colecovision) | [Latest release](https://github.com/esp32-systems/colecovision/releases/latest) |
 | [VTech CreatiVision](https://github.com/esp32-systems/creativision) | [Latest release](https://github.com/esp32-systems/creativision/releases/latest) |
 | [Epoch Cassette Vision](https://github.com/esp32-systems/epoch-cassettevision) | [Latest release](https://github.com/esp32-systems/epoch-cassettevision/releases/latest) |
 | [Mattel Intellivision](https://github.com/esp32-systems/mattel-intellivision) | [Latest release](https://github.com/esp32-systems/mattel-intellivision/releases/latest) |
