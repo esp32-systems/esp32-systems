@@ -16,6 +16,13 @@ The launcher lets the board hold up to seven emulators, with a menu to choose be
 2. Connect the board's USB-C socket to your PC.
 3. In a terminal in that folder, type `esptool write-flash 0 loader-board.bin` (`./esptool` on Linux or a Mac). The board restarts, and shows the launcher's menu, with seven empty slots.
 
+**Or install it from a web page**, with nothing but the file to download. It needs Chrome or Edge on a PC or Mac :
+
+1. Download `loader-board.bin`, and connect the board's USB-C socket to your PC.
+2. Open [Espressif's web page](https://espressif.github.io/esptool-js/), press Connect under "Program", and choose the board in the list.
+3. Set the Flash Address to `0x0`, choose `loader-board.bin` as the file, and press Program.
+4. When it has finished, press the board's reset button.
+
 **To put an emulator in a slot**, choose the slot in the menu, and press Tab. The ones in red are on the SD card, and the ones in magenta are on GitHub, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to a folder called `systems` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
 
 **To use it** :
