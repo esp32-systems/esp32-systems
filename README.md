@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-58 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+60 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -102,6 +102,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Elan Enterprise](https://github.com/esp32-systems/elan-enterprise) | [Latest release](https://github.com/esp32-systems/elan-enterprise/releases/latest) |
 | [Flare One](https://github.com/esp32-systems/flare-one) | [Latest release](https://github.com/esp32-systems/flare-one/releases/latest) |
 | [Jupiter Ace](https://github.com/esp32-systems/jupiter-ace) | [Latest release](https://github.com/esp32-systems/jupiter-ace/releases/latest) |
+| [MicroBee](https://github.com/esp32-systems/microbee) | [Latest release](https://github.com/esp32-systems/microbee/releases/latest) |
 | [Mindset](https://github.com/esp32-systems/mindset) | [Latest release](https://github.com/esp32-systems/mindset/releases/latest) |
 | [MSX 1, 2, 2+ and Turbo R](https://github.com/esp32-systems/msx-turbor) | [Latest release](https://github.com/esp32-systems/msx-turbor/releases/latest) |
 | [NABU PC](https://github.com/esp32-systems/nabu) | [Latest release](https://github.com/esp32-systems/nabu/releases/latest) |
@@ -132,6 +133,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [VTech CreatiVision](https://github.com/esp32-systems/creativision) | [Latest release](https://github.com/esp32-systems/creativision/releases/latest) |
 | [Epoch Cassette Vision](https://github.com/esp32-systems/epoch-cassettevision) | [Latest release](https://github.com/esp32-systems/epoch-cassettevision/releases/latest) |
 | [Mattel Intellivision](https://github.com/esp32-systems/mattel-intellivision) | [Latest release](https://github.com/esp32-systems/mattel-intellivision/releases/latest) |
+| [Vectrex](https://github.com/esp32-systems/vectrex) | [Latest release](https://github.com/esp32-systems/vectrex/releases/latest) |
 | [RCA Studio IV](https://github.com/esp32-systems/rca-studio-iv) | [Latest release](https://github.com/esp32-systems/rca-studio-iv/releases/latest) |
 | [Nintendo NES and Famicom](https://github.com/esp32-systems/nes) | [Latest release](https://github.com/esp32-systems/nes/releases/latest) |
 | [Super NES and Super Famicom](https://github.com/esp32-systems/snes) | [Latest release](https://github.com/esp32-systems/snes/releases/latest) |
