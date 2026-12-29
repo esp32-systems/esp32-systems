@@ -72,7 +72,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Acorn Archimedes (A3000, A3010, A3020, A4000)](https://github.com/esp32-systems/acorn-archimedes) | [Latest release](https://github.com/esp32-systems/acorn-archimedes/releases/latest) |
 | [BBC Micro Model B and B+, and Master 128](https://github.com/esp32-systems/acorn-bbc-micro) | [Latest release](https://github.com/esp32-systems/acorn-bbc-micro/releases/latest) |
 | [Sinclair QL](https://github.com/esp32-systems/sinclair-ql) | [Latest release](https://github.com/esp32-systems/sinclair-ql/releases/latest) |
-| [Sinclair ZX Spectrum 16K, 48K, 128K, +2, +2A and +3](https://github.com/esp32-systems/sinclair-spectrum) | Coming soon |
+| [Sinclair ZX Spectrum 16K, 48K, 128K, +2, +2A and +3](https://github.com/esp32-systems/sinclair-spectrum) | [Latest release](https://github.com/esp32-systems/sinclair-spectrum/releases/latest) |
 
 ### Atari, Commodore and Tandy
 
