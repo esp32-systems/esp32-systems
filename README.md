@@ -81,7 +81,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Amiga A1200, A500 and CD32](https://github.com/esp32-systems/amiga-1200) | [Latest release](https://github.com/esp32-systems/amiga-1200/releases/latest) |
 | [Atari 400, 800, 800XL, 130XE and XEGS](https://github.com/esp32-systems/atari-8-bit) | [Latest release](https://github.com/esp32-systems/atari-8-bit/releases/latest) |
 | [Atari ST, STE and Mega STE](https://github.com/esp32-systems/atari-mega-ste) | [Latest release](https://github.com/esp32-systems/atari-mega-ste/releases/latest) |
-| [Commodore 64](https://github.com/esp32-systems/commodore-64) | Coming soon |
+| [Commodore 64](https://github.com/esp32-systems/commodore-64) | [Latest release](https://github.com/esp32-systems/commodore-64/releases/latest) |
 | [Commodore 128](https://github.com/esp32-systems/commodore-128) | [Latest release](https://github.com/esp32-systems/commodore-128/releases/latest) |
 | [Commodore 65](https://github.com/esp32-systems/commodore-65) | [Latest release](https://github.com/esp32-systems/commodore-65/releases/latest) |
 | [Commodore Plus/4](https://github.com/esp32-systems/commodore-plus4) | [Latest release](https://github.com/esp32-systems/commodore-plus4/releases/latest) |
