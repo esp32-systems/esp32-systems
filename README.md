@@ -96,7 +96,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Amstrad CPC 464, 664 and 6128, Plus and GX4000](https://github.com/esp32-systems/amstrad-cpc) | [Latest release](https://github.com/esp32-systems/amstrad-cpc/releases/latest) |
 | [Apple II, II Plus, IIe and IIc](https://github.com/esp32-systems/apple-ii) | [Latest release](https://github.com/esp32-systems/apple-ii/releases/latest) |
 | [Apple IIgs](https://github.com/esp32-systems/apple-iigs) | [Latest release](https://github.com/esp32-systems/apple-iigs/releases/latest) |
-| [Apple Macintosh LC](https://github.com/esp32-systems/apple-macintosh-lc) | Coming soon |
+| [Apple Macintosh LC](https://github.com/esp32-systems/apple-macintosh-lc) | [Latest release](https://github.com/esp32-systems/apple-macintosh-lc/releases/latest) |
 | [Camputers Lynx](https://github.com/esp32-systems/camputers-lynx) | [Latest release](https://github.com/esp32-systems/camputers-lynx/releases/latest) |
 | [COMX-35](https://github.com/esp32-systems/comx-35) | [Latest release](https://github.com/esp32-systems/comx-35/releases/latest) |
 | [Cybervision 2001](https://github.com/esp32-systems/cybervision) | [Latest release](https://github.com/esp32-systems/cybervision/releases/latest) |
