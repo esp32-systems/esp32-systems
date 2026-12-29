@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-60 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+63 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -23,7 +23,7 @@ The launcher lets the board hold up to seven emulators, with a menu to choose be
 3. Set the Flash Address to `0x0`, choose `loader-board.bin` as the file, and press Program.
 4. When it has finished, press the board's reset button.
 
-**To put an emulator in a slot**, choose the slot in the menu, and press Tab. The ones in red are on the SD card, and the ones in magenta are on GitHub, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to a folder called `systems` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
+**To put an emulator in a slot**, choose the slot in the menu, and press Tab. The ones in red are on the SD card, and the ones in magenta are on GitHub, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to `/systems/binaries` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
 
 **To use it** :
 
@@ -72,6 +72,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Acorn Archimedes (A3000, A3010, A3020, A4000)](https://github.com/esp32-systems/acorn-archimedes) | [Latest release](https://github.com/esp32-systems/acorn-archimedes/releases/latest) |
 | [BBC Micro Model B and B+, and Master 128](https://github.com/esp32-systems/acorn-bbc-micro) | [Latest release](https://github.com/esp32-systems/acorn-bbc-micro/releases/latest) |
 | [Sinclair QL](https://github.com/esp32-systems/sinclair-ql) | [Latest release](https://github.com/esp32-systems/sinclair-ql/releases/latest) |
+| [Sinclair ZX Spectrum 16K, 48K, 128K, +2, +2A and +3](https://github.com/esp32-systems/sinclair-spectrum) | Coming soon |
 
 ### Atari, Commodore and Tandy
 
@@ -80,6 +81,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Amiga A1200, A500 and CD32](https://github.com/esp32-systems/amiga-1200) | [Latest release](https://github.com/esp32-systems/amiga-1200/releases/latest) |
 | [Atari 400, 800, 800XL, 130XE and XEGS](https://github.com/esp32-systems/atari-8-bit) | [Latest release](https://github.com/esp32-systems/atari-8-bit/releases/latest) |
 | [Atari ST, STE and Mega STE](https://github.com/esp32-systems/atari-mega-ste) | [Latest release](https://github.com/esp32-systems/atari-mega-ste/releases/latest) |
+| [Commodore 64](https://github.com/esp32-systems/commodore-64) | Coming soon |
 | [Commodore 128](https://github.com/esp32-systems/commodore-128) | [Latest release](https://github.com/esp32-systems/commodore-128/releases/latest) |
 | [Commodore 65](https://github.com/esp32-systems/commodore-65) | [Latest release](https://github.com/esp32-systems/commodore-65/releases/latest) |
 | [Commodore Plus/4](https://github.com/esp32-systems/commodore-plus4) | [Latest release](https://github.com/esp32-systems/commodore-plus4/releases/latest) |
@@ -94,6 +96,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Amstrad CPC 464, 664 and 6128, Plus and GX4000](https://github.com/esp32-systems/amstrad-cpc) | [Latest release](https://github.com/esp32-systems/amstrad-cpc/releases/latest) |
 | [Apple II, II Plus, IIe and IIc](https://github.com/esp32-systems/apple-ii) | [Latest release](https://github.com/esp32-systems/apple-ii/releases/latest) |
 | [Apple IIgs](https://github.com/esp32-systems/apple-iigs) | [Latest release](https://github.com/esp32-systems/apple-iigs/releases/latest) |
+| [Apple Macintosh LC](https://github.com/esp32-systems/apple-macintosh-lc) | Coming soon |
 | [Camputers Lynx](https://github.com/esp32-systems/camputers-lynx) | [Latest release](https://github.com/esp32-systems/camputers-lynx/releases/latest) |
 | [COMX-35](https://github.com/esp32-systems/comx-35) | [Latest release](https://github.com/esp32-systems/comx-35/releases/latest) |
 | [Cybervision 2001](https://github.com/esp32-systems/cybervision) | [Latest release](https://github.com/esp32-systems/cybervision/releases/latest) |
