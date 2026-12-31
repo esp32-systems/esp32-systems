@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-69 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+70 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -142,6 +142,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Mattel Intellivision](https://github.com/esp32-systems/mattel-intellivision) | [Latest release](https://github.com/esp32-systems/mattel-intellivision/releases/latest) |
 | [VideoBrain Family Computer](https://github.com/esp32-systems/videobrain) | [Latest release](https://github.com/esp32-systems/videobrain/releases/latest) |
 | [Vectrex](https://github.com/esp32-systems/vectrex) | [Latest release](https://github.com/esp32-systems/vectrex/releases/latest) |
+| [RCA Studio II, III and Visicom COM-100](https://github.com/esp32-systems/rca-studio-ii) | [Latest release](https://github.com/esp32-systems/rca-studio-ii/releases/latest) |
 | [RCA Studio IV](https://github.com/esp32-systems/rca-studio-iv) | [Latest release](https://github.com/esp32-systems/rca-studio-iv/releases/latest) |
 | [Nintendo NES and Famicom](https://github.com/esp32-systems/nes) | [Latest release](https://github.com/esp32-systems/nes/releases/latest) |
 | [Super NES and Super Famicom](https://github.com/esp32-systems/snes) | [Latest release](https://github.com/esp32-systems/snes/releases/latest) |
