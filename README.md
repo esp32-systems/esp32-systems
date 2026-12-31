@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-64 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+67 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -88,6 +88,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Commodore Plus/4](https://github.com/esp32-systems/commodore-plus4) | [Latest release](https://github.com/esp32-systems/commodore-plus4/releases/latest) |
 | [Commodore VIC-20](https://github.com/esp32-systems/commodore-vic20) | [Latest release](https://github.com/esp32-systems/commodore-vic20/releases/latest) |
 | [Tandy Color Computer 2 and 3, and Dragon 32 and 64](https://github.com/esp32-systems/tandy-coco-dragon) | [Latest release](https://github.com/esp32-systems/tandy-coco-dragon/releases/latest) |
+| [Tandy MC-10](https://github.com/esp32-systems/tandy-mc10) | [Latest release](https://github.com/esp32-systems/tandy-mc10/releases/latest) |
 | [TRS-80 Model I, III and 4](https://github.com/esp32-systems/trs-80) | [Latest release](https://github.com/esp32-systems/trs-80/releases/latest) |
 
 ### Other home computers
