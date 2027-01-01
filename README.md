@@ -23,16 +23,32 @@ The launcher lets the board hold up to seven emulators, with a menu to choose be
 3. Set the Flash Address to `0x0`, choose `loader-board.bin` as the file, and press Program.
 4. When it has finished, press the board's reset button.
 
-**To put an emulator in a slot**, press Ctrl and its number in the menu. The ones with a version are on the SD card, and the ones that say GitHub are fetched from there, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to `/systems/binaries` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
+**To put an emulator in a slot** :
 
-**To use it** :
+1. In the menu, hold Ctrl and press the slot's number, 1 to 7. A list of the emulators appears.
+2. Go to the one you want with Up and Down, or press its first letter.
+3. Press Return. It goes into the slot, and the bar at the bottom shows how far it has got.
 
-| | |
+Those with a version number are on the SD card already. Those that say GitHub are fetched from there first, which needs an Ethernet cable in the board. With no cable, copy the `-board.bin` file from an emulator's release to `/systems/binaries` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
+
+**In the menu** :
+
+| Key | |
 | --- | --- |
-| 1 to 7 | Run the system in that slot. From then on, it starts by itself when the board is switched on |
-| Shift held at power up, or Shift-Pause in an emulator | Back to the menu |
-| Tab in the main menu | Change what is in a slot |
-| Tab again | Refresh : bring all the emulators you have up to date |
+| 1 to 7 | Run the emulator in that slot. From then on, it starts by itself when the board is switched on |
+| Ctrl and 1 to 7 | Change what is in that slot |
+| Up, Down, then Return | Another way to run one |
+
+**In the list of emulators** :
+
+| Key | |
+| --- | --- |
+| Up, Down, or a letter | Choose one |
+| Return | Put it in the slot |
+| Tab | Refresh : bring all the emulators you have up to date |
+| Escape | Go back, and change nothing |
+
+**To get back to the menu** from an emulator, press Shift-Pause. Or hold Shift while the board is switched on.
 
 The rest is in its [install.md](https://github.com/esp32-systems/loader/blob/main/documents/install.md) and [usage.md](https://github.com/esp32-systems/loader/blob/main/documents/usage.md).
 
