@@ -151,7 +151,6 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Nintendo NES and Famicom](https://github.com/esp32-systems/nes) | [Latest release](https://github.com/esp32-systems/nes/releases/latest) |
 | [Super NES and Super Famicom](https://github.com/esp32-systems/snes) | [Latest release](https://github.com/esp32-systems/snes/releases/latest) |
 | [Sega Genesis and Master System](https://github.com/esp32-systems/genesis) | [Latest release](https://github.com/esp32-systems/genesis/releases/latest) |
-| [PICO-8](https://github.com/esp32-systems/pico-8) | [Latest release](https://github.com/esp32-systems/pico-8/releases/latest) |
 
 ### Modern machines
 
@@ -165,6 +164,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Lisp machine, a new one](https://github.com/esp32-systems/lisp-machine) | [Latest release](https://github.com/esp32-systems/lisp-machine/releases/latest) |
 | [Neo6502](https://github.com/esp32-systems/neo6502) | [Latest release](https://github.com/esp32-systems/neo6502/releases/latest) |
 | [Oberon](https://github.com/esp32-systems/oberon) | [Latest release](https://github.com/esp32-systems/oberon/releases/latest) |
+| [PICO-8](https://github.com/esp32-systems/pico-8) | [Latest release](https://github.com/esp32-systems/pico-8/releases/latest) |
 | [X65](https://github.com/esp32-systems/x65) | [Latest release](https://github.com/esp32-systems/x65/releases/latest) |
 | [ZX Spectrum Next](https://github.com/esp32-systems/spectrum-next) | [Latest release](https://github.com/esp32-systems/spectrum-next/releases/latest) |
 
