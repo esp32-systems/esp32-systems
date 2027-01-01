@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-70 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+71 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -57,6 +57,7 @@ These sell it too :
 
 | Supplier | Price |
 | --- | --- |
+| [Fairchild Channel F](https://github.com/esp32-systems/fairchild-channel-f) | [Latest release](https://github.com/esp32-systems/fairchild-channel-f/releases/latest) |
 | [Mouser](https://www.mouser.com/ProductDetail/Olimex-Ltd/ESP32-P4-PC?qs=Omd18uQ5iJEaqvHntT7MFw%3D%3D) | About 29 USD |
 | [DigiKey](https://www.digikey.com/en/products/detail/olimex-ltd/ESP32-P4-PC/29208985) | About 25 EUR |
 
