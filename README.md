@@ -159,7 +159,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [Agon Light](https://github.com/esp32-systems/agon-light) | [Latest release](https://github.com/esp32-systems/agon-light/releases/latest) |
 | [Aquarius+](https://github.com/esp32-systems/aquarius-plus) | [Latest release](https://github.com/esp32-systems/aquarius-plus/releases/latest) |
 | [Commander X16](https://github.com/esp32-systems/commander-x16) | [Latest release](https://github.com/esp32-systems/commander-x16/releases/latest) |
-| [Foenix F256K and F256Jr](https://github.com/esp32-systems/foenix-f256) | [Latest release](https://github.com/esp32-systems/foenix-f256/releases/latest) |
+| [Foenix F256K, F256Jr, F256K2 and F256Jr2](https://github.com/esp32-systems/foenix-f256) | [Latest release](https://github.com/esp32-systems/foenix-f256/releases/latest) |
 | [GameTank](https://github.com/esp32-systems/gametank) | [Latest release](https://github.com/esp32-systems/gametank/releases/latest) |
 | [Lisp machine, a new one](https://github.com/esp32-systems/lisp-machine) | [Latest release](https://github.com/esp32-systems/lisp-machine/releases/latest) |
 | [Neo6502](https://github.com/esp32-systems/neo6502) | [Latest release](https://github.com/esp32-systems/neo6502/releases/latest) |
