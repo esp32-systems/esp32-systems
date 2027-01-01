@@ -23,14 +23,13 @@ The launcher lets the board hold up to seven emulators, with a menu to choose be
 3. Set the Flash Address to `0x0`, choose `loader-board.bin` as the file, and press Program.
 4. When it has finished, press the board's reset button.
 
-**To put an emulator in a slot**, choose the slot in the menu, and press Tab. The ones in red are on the SD card, and the ones in magenta are on GitHub, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to `/systems/binaries` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
+**To put an emulator in a slot**, press Ctrl and its number in the menu. The ones with a version are on the SD card, and the ones that say GitHub are fetched from there, which needs an Ethernet cable in the board. Choose one and press Return. With no cable, copy the `-board.bin` file from an emulator's release to `/systems/binaries` on the SD card, and it is in the list. Its ROMs, if it needs them, go on the card too, as its own `install.md` says.
 
 **To use it** :
 
 | | |
 | --- | --- |
-| Up, Down, or a letter | Choose a system |
-| Return | Run it. From then on, it starts by itself when the board is switched on |
+| 1 to 7 | Run the system in that slot. From then on, it starts by itself when the board is switched on |
 | Shift held at power up, or Shift-Pause in an emulator | Back to the menu |
 | Tab in the main menu | Change what is in a slot |
 | Tab again | Refresh : bring all the emulators you have up to date |
