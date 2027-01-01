@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-71 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+72 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -135,6 +135,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | --- | --- |
 | [Atari 5200](https://github.com/esp32-systems/atari-5200) | [Latest release](https://github.com/esp32-systems/atari-5200/releases/latest) |
 | [Atari 7800 and 2600](https://github.com/esp32-systems/atari-7800) | [Latest release](https://github.com/esp32-systems/atari-7800/releases/latest) |
+| [Bally Astrocade](https://github.com/esp32-systems/bally-astrocade) | [Latest release](https://github.com/esp32-systems/bally-astrocade/releases/latest) |
 | [Casio PV-1000](https://github.com/esp32-systems/casio-pv1000) | [Latest release](https://github.com/esp32-systems/casio-pv1000/releases/latest) |
 | [ColecoVision](https://github.com/esp32-systems/colecovision) | [Latest release](https://github.com/esp32-systems/colecovision/releases/latest) |
 | [VTech CreatiVision](https://github.com/esp32-systems/creativision) | [Latest release](https://github.com/esp32-systems/creativision/releases/latest) |
