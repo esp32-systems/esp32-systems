@@ -57,7 +57,6 @@ These sell it too :
 
 | Supplier | Price |
 | --- | --- |
-| [Fairchild Channel F](https://github.com/esp32-systems/fairchild-channel-f) | [Latest release](https://github.com/esp32-systems/fairchild-channel-f/releases/latest) |
 | [Mouser](https://www.mouser.com/ProductDetail/Olimex-Ltd/ESP32-P4-PC?qs=Omd18uQ5iJEaqvHntT7MFw%3D%3D) | About 29 USD |
 | [DigiKey](https://www.digikey.com/en/products/detail/olimex-ltd/ESP32-P4-PC/29208985) | About 25 EUR |
 
@@ -140,6 +139,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [ColecoVision](https://github.com/esp32-systems/colecovision) | [Latest release](https://github.com/esp32-systems/colecovision/releases/latest) |
 | [VTech CreatiVision](https://github.com/esp32-systems/creativision) | [Latest release](https://github.com/esp32-systems/creativision/releases/latest) |
 | [Epoch Cassette Vision](https://github.com/esp32-systems/epoch-cassettevision) | [Latest release](https://github.com/esp32-systems/epoch-cassettevision/releases/latest) |
+| [Fairchild Channel F](https://github.com/esp32-systems/fairchild-channel-f) | [Latest release](https://github.com/esp32-systems/fairchild-channel-f/releases/latest) |
 | [Mattel Intellivision](https://github.com/esp32-systems/mattel-intellivision) | [Latest release](https://github.com/esp32-systems/mattel-intellivision/releases/latest) |
 | [VideoBrain Family Computer](https://github.com/esp32-systems/videobrain) | [Latest release](https://github.com/esp32-systems/videobrain/releases/latest) |
 | [Vectrex](https://github.com/esp32-systems/vectrex) | [Latest release](https://github.com/esp32-systems/vectrex/releases/latest) |
