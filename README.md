@@ -52,6 +52,17 @@ Those with a version number are on the SD card already. Those that say GitHub ar
 
 The rest is in its [install.md](https://github.com/esp32-systems/loader/blob/main/documents/install.md) and [usage.md](https://github.com/esp32-systems/loader/blob/main/documents/usage.md).
 
+## Keys that are the same in every emulator
+
+| Key | |
+| --- | --- |
+| Ctrl-F11 | The emulator's menu : disks, tapes, cartridges and settings |
+| Scroll Lock | The debugger, in nearly all of them |
+| Ctrl-F12 | Turbo, in most of them |
+| Shift-Pause | Back to the launcher, if the board has it |
+
+**The menu was on Print Screen until the releases of 1st January 2027.** Windows and Linux use that key themselves. The rest of an emulator's keys are in its `usage.md`.
+
 ## The board
 
 [<img src="board.jpg" width="420" alt="The Olimex ESP32-P4-PC board">](https://www.olimex.com/Products/IoT/ESP32-P4/ESP32-P4-PC/open-source-hardware)
