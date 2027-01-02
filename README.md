@@ -1,6 +1,6 @@
 # Emulators for the Olimex ESP32-P4-PC
 
-75 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
+76 old and new computers and consoles, emulated on a small board that plugs into a monitor and a USB keyboard. Each one also runs on a Linux or Windows PC.
 
 **For additional systems, or bug fixes, contact paul AT robsons.org.uk**
 
@@ -140,6 +140,7 @@ Olimex has [more distributors](https://www.olimex.com/Distributors/) around the 
 | [MSX 1, 2, 2+ and Turbo R](https://github.com/esp32-systems/msx-turbor) | [Latest release](https://github.com/esp32-systems/msx-turbor/releases/latest) |
 | [NABU PC](https://github.com/esp32-systems/nabu) | [Latest release](https://github.com/esp32-systems/nabu/releases/latest) |
 | [Oric-1, Oric Atmos and Telestrat](https://github.com/esp32-systems/oric) | [Latest release](https://github.com/esp32-systems/oric/releases/latest) |
+| [Powertran Cortex](https://github.com/esp32-systems/powertran-cortex) | [Latest release](https://github.com/esp32-systems/powertran-cortex/releases/latest) |
 | [SAM Coupé](https://github.com/esp32-systems/sam-coupe) | [Latest release](https://github.com/esp32-systems/sam-coupe/releases/latest) |
 | [Sharp MZ-700, MZ-80K and MZ-80A](https://github.com/esp32-systems/sharp-mz700) | [Latest release](https://github.com/esp32-systems/sharp-mz700/releases/latest) |
 | [Sharp X1 and X1 turbo](https://github.com/esp32-systems/sharp-x1) | [Latest release](https://github.com/esp32-systems/sharp-x1/releases/latest) |
